@@ -1,0 +1,159 @@
+/* Greeting */
+.dash-greeting {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.dash-title {
+  font-family: "Syne", sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #f0fdf4;
+}
+.dash-sub { color: #64748b; margin-top: 0.25rem; font-size: 0.9rem; }
+.dash-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+
+/* Stats grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: 16px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.stat-card:hover { transform: translateY(-3px); }
+.stat-card--green  { border-color: rgba(74,222,128,0.2); }
+.stat-card--amber  { border-color: rgba(251,191,36,0.2); }
+.stat-card--red    { border-color: rgba(248,113,113,0.2); }
+.stat-card--blue   { border-color: rgba(96,165,250,0.2); }
+.stat-card--purple { border-color: rgba(167,139,250,0.2); }
+
+.stat-card__icon {
+  font-size: 1.8rem;
+  width: 48px; height: 48px;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,0.04);
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+.stat-card__body   { display: flex; flex-direction: column; }
+.stat-card__value  {
+  font-family: "Syne", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #f0fdf4;
+}
+.stat-card__label  { font-size: 0.78rem; color: #64748b; font-weight: 600; }
+
+/* Section */
+.dash-section { margin-bottom: 2.5rem; }
+.dash-section__header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.dash-section__title {
+  font-family: "Syne", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #f0fdf4;
+}
+
+/* Table */
+.admin-table {
+  border-radius: 16px;
+  overflow: hidden;
+}
+.admin-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.admin-table th {
+  padding: 0.85rem 1.25rem;
+  text-align: left;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #475569;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  background: rgba(255,255,255,0.02);
+}
+.admin-table td {
+  padding: 0.9rem 1.25rem;
+  font-size: 0.875rem;
+  color: #94a3b8;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  vertical-align: middle;
+}
+.admin-table tr:last-child td { border-bottom: none; }
+.admin-table tr:hover td { background: rgba(255,255,255,0.02); }
+
+.order-code {
+  background: rgba(255,255,255,0.06);
+  padding: 0.2rem 0.5rem;
+  border-radius: 5px;
+  font-size: 0.78rem;
+  color: #f0fdf4;
+  letter-spacing: 0.05em;
+}
+.customer-cell { display: flex; align-items: center; gap: 0.6rem; }
+.customer-avatar {
+  width: 30px; height: 30px;
+  background: linear-gradient(135deg, #4ade80, #22c55e);
+  color: #052e16;
+  font-size: 0.75rem;
+  font-weight: 800;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.customer-name  { display: block; font-size: 0.875rem; color: #f0fdf4; font-weight: 600; }
+.customer-email { display: block; font-size: 0.72rem; color: #475569; }
+.amount-cell    { font-family: "Syne", sans-serif; font-weight: 700; color: #4ade80; font-size: 0.95rem; }
+.date-cell      { color: #475569 !important; font-size: 0.8rem !important; }
+.table-empty    { text-align: center; padding: 2rem; color: #475569; font-size: 0.875rem; }
+
+/* Low stock */
+.low-stock-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.85rem;
+}
+.low-stock-item {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.85rem;
+  border-radius: 12px;
+  border-color: rgba(251,191,36,0.2);
+}
+.low-stock-img {
+  width: 44px; height: 44px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+.low-stock-info { display: flex; flex-direction: column; gap: 0.3rem; }
+.low-stock-name { font-size: 0.85rem; font-weight: 600; color: #f0fdf4; }
+
+@media (max-width: 900px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 580px) {
+  .stats-grid { grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  .stat-card  { padding: 1rem; }
+  .stat-card__value { font-size: 1.2rem; }
+  .admin-table th:nth-child(5),
+  .admin-table td:nth-child(5) { display: none; }
+}

@@ -1,0 +1,52 @@
+.ap-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+.ap-count { font-size: 0.82rem; color: #475569; }
+
+.product-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.product-cell__img {
+  width: 44px; height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.product-cell__name { display: block; font-size: 0.875rem; font-weight: 600; color: #f0fdf4; }
+.product-cell__unit { display: block; font-size: 0.72rem; color: #475569; }
+
+.toggle-btn {
+  padding: 0.28rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid;
+  transition: all 0.18s;
+}
+.toggle-btn--on  {
+  background: rgba(74,222,128,0.12);
+  border-color: rgba(74,222,128,0.3);
+  color: #4ade80;
+}
+.toggle-btn--off {
+  background: rgba(248,113,113,0.1);
+  border-color: rgba(248,113,113,0.25);
+  color: #f87171;
+}
+
+.action-btns { display: flex; gap: 0.4rem; }
+
+.row-disabled td { opacity: 0.5; }
+
+/* Reuse admin-table from AdminDashboard */
+.admin-products .dash-title { font-family: "Syne", sans-serif; font-size: 2rem; font-weight: 800; color: #f0fdf4; }
+.admin-products .dash-sub   { color: #64748b; margin-top: 0.25rem; font-size: 0.9rem; }
+.admin-products .dash-greeting { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; }
+.admin-products .amount-cell { font-family: "Syne", sans-serif; font-weight: 700; color: #4ade80; }

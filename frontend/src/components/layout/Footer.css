@@ -1,0 +1,95 @@
+.footer {
+  position: relative;
+  background: #070b0e;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  margin-top: 3rem;
+  overflow: hidden;
+}
+.footer__glow {
+  position: absolute;
+  margin-bottom: 1rem;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 600px; height: 2px;
+  background: linear-gradient(90deg, transparent, #4ade80, transparent);
+}
+.footer__inner {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.2fr;
+  gap: 3rem;
+  padding: 3.5rem 1.5rem 2.5rem;
+  margin-top: 1rem;
+}
+.footer__logo {
+  font-family: "Syne", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 0.8rem;
+}
+.footer__logo .accent { color: #4ade80; }
+.footer__brand p { font-size: 0.875rem; color: #64748b; line-height: 1.7; max-width: 240px; }
+.footer__socials { display: flex; gap: 0.5rem; margin-top: 1.2rem; }
+.social-btn {
+  width: 34px; height: 34px;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.18s;
+}
+.social-btn:hover { background: rgba(74,222,128,0.1); border-color: rgba(74,222,128,0.3); }
+.footer__col h4 {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #4ade80;
+  margin-bottom: 1rem;
+}
+.footer__col li, .footer__col a {
+  font-size: 0.875rem;
+  color: #64748b;
+  padding: 0.25rem 0;
+  display: block;
+  transition: color 0.18s;
+}
+.footer__col a:hover { color: crimson; }
+.footer__bottom {
+  border-top: 1px solid rgba(255,255,255,0.05);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  color: #334155;
+}
+.footer__bottom h4 {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 10px;
+  color: #4ade80;
+  margin-bottom: 1rem;
+}
+.footer__bottom h3 {
+  color: crimson;
+  font-family: "Syne", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  
+}
+.abc{
+  display:flex;
+  text-align: center;
+}
+.footer__tech { color: #1e3a2f; }
+@media (max-width: 768px) {
+  .footer__inner { grid-template-columns: 1fr 1fr; gap: 2rem; }
+}
+@media (max-width: 480px) {
+  .footer__inner { grid-template-columns: 1fr; }
+  .footer__bottom { flex-direction: column; gap: 0.4rem; text-align: center; }
+}
